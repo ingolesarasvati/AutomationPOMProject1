@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Test(failed)" verbose="0">
+    <parameter name="browserName" value="chrome"/>
+    <classes>
+      <class name="package_01.Amazon_01.TC_01_LoginToAmazon">
+        <methods>
+          <include name="withValidCredentials"/>
+          <include name="browserLaunch"/>
+          <include name="browserQuit"/>
+        </methods>
+      </class> <!-- package_01.Amazon_01.TC_01_LoginToAmazon -->
+      <class name="package_01.Amazon_01.TC_05_LoginToAmazonWithInvalidCredentials">
+        <methods>
+          <include name="withValidCredentials"/>
+          <include name="browserLaunch"/>
+          <include name="browserQuit"/>
+        </methods>
+      </class> <!-- package_01.Amazon_01.TC_05_LoginToAmazonWithInvalidCredentials -->
+      <class name="package_01.Amazon_01.TC_03_LoginToAmazonSearchingLogout">
+        <methods>
+          <include name="browserLaunch"/>
+          <include name="searchingProductAndSignOut"/>
+          <include name="browserQuit"/>
+        </methods>
+      </class> <!-- package_01.Amazon_01.TC_03_LoginToAmazonSearchingLogout -->
+      <class name="package_01.Amazon_01.TC_02_LoginToAmazonSearching">
+        <methods>
+          <include name="searchingProduct"/>
+          <include name="browserLaunch"/>
+          <include name="browserQuit"/>
+        </methods>
+      </class> <!-- package_01.Amazon_01.TC_02_LoginToAmazonSearching -->
+      <class name="package_01.Amazon_01.TC_04_LoginToAmazonEditProfile">
+        <methods>
+          <include name="browserLaunch"/>
+          <include name="loginToAmazonAndEditProfile"/>
+          <include name="browserQuit"/>
+        </methods>
+      </class> <!-- package_01.Amazon_01.TC_04_LoginToAmazonEditProfile -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
