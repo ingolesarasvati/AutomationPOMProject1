@@ -2,12 +2,13 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Suite">
   <test thread-count="5" name="Test">
-   <parameter name="browserName" value="chrome"></parameter>
+  <parameter name="browserName" value="chrome"></parameter>
     <classes>
       <class name="package_01.Amazon_01.TC_02_LoginToAmazonSearching"/>
       <class name="package_01.Amazon_01.TC_05_LoginToAmazonWithInvalidCredentials"/>
       <class name="package_01.Amazon_01.TC_04_LoginToAmazonEditProfile"/>
       <class name="package_01.Amazon_01.TC_01_LoginToAmazon"/>
+      <class name="package_01.Amazon_01.TC_09_LoginAmazonAndAddProductToCart"/>
       <class name="package_01.Amazon_01.TC_03_LoginToAmazonSearchingLogout"/>
     </classes>
   </test> <!-- Test -->
